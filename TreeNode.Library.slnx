@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="TreeNode.Console_1/TreeNode.Console_1.csproj" />
+  <Project Path="TreeNode.Console_2/TreeNode.Console_2.csproj" />
+  <Project Path="TreeNode.Library/TreeNode.Library.csproj" />
+  <Project Path="TreeNode.Winfom/TreeNode.Winfom.csproj" />
+</Solution>
